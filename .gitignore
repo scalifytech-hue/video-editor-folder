@@ -1,0 +1,26 @@
+# Local inputs and outputs
+/raw/
+/projects/*
+!/projects/.gitkeep
+/out/*
+!/out/snapshots/
+/out/snapshots/*
+!/out/snapshots/.gitkeep
+brand/assets/*
+!brand/assets/README.md
+!brand/assets/scalify.css
+!brand/assets/Scalify-logo.svg
+!brand/assets/Scalify-logo-dark.svg
+!brand/assets/Heebo-Variable.ttf
+!brand/assets/Inter-Variable.ttf
+!brand/assets/Heebo-OFL.txt
+!brand/assets/Inter-OFL.txt
+reference/*
+!reference/notes.md
+
+# Local dependencies and configuration
+/.agents/
+/node_modules/
+/.hyperframes/
+.env
+.env.*

@@ -1,0 +1,33 @@
+{
+  "colors": {
+    "background": "#000000",
+    "backgroundGlow": "#290610",
+    "surface": "#1E1E1E",
+    "text": "#FFFFFF",
+    "accent": "#F81C5D",
+    "captionBackground": "#141414",
+    "captionHighlight": "#F81C5D",
+    "captionText": "#FFFFFF",
+    "captionHighlightText": "#F81C5D",
+    "lightBackground": "#FFFFFF",
+    "lightSurface": "#F5F8FA",
+    "lightText": "#181818",
+    "cardBorder": "#3C3034",
+    "gradientBlue": "#059DFF",
+    "gradientPurple": "#6549D5",
+    "gradientPink": "#E33FA1",
+    "gradientCoral": "#FB5343"
+  },
+  "fonts": {
+    "display": "Heebo",
+    "body": "Heebo",
+    "captions": "Heebo",
+    "latin": "Inter",
+    "files": [
+      "assets/Heebo-Variable.ttf",
+      "assets/Inter-Variable.ttf"
+    ]
+  },
+  "logo": "assets/logo.jpeg",
+  "stylesheet": "assets/scalify.css"
+}

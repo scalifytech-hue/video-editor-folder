@@ -1,0 +1,44 @@
+@font-face {
+  font-family: "Heebo";
+  src: url("./Heebo-Variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./Inter-Variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+}
+
+:root {
+  --scalify-background: #000000;
+  --scalify-background-glow: #290610;
+  --scalify-surface: #1E1E1E;
+  --scalify-text: #FFFFFF;
+  --scalify-accent: #F81C5D;
+  --scalify-caption-background: #141414;
+  --scalify-caption-highlight: #F81C5D;
+  --scalify-caption-text: #FFFFFF;
+  --scalify-caption-highlight-text: #F81C5D;
+  --scalify-light-background: #FFFFFF;
+  --scalify-light-surface: #F5F8FA;
+  --scalify-light-text: #181818;
+  --scalify-card-border: #3C3034;
+  --scalify-gradient-blue: #059DFF;
+  --scalify-gradient-purple: #6549D5;
+  --scalify-gradient-pink: #E33FA1;
+  --scalify-gradient-coral: #FB5343;
+  --scalify-font-hebrew: "Heebo", Arial, sans-serif;
+  --scalify-font-latin: "Inter", "Heebo", Arial, sans-serif;
+  --scalify-card-radius: 16px;
+  --scalify-pill-radius: 999px;
+  --scalify-cta-gradient: linear-gradient(
+    95deg,
+    var(--scalify-gradient-blue) 15%,
+    var(--scalify-gradient-purple) 45%,
+    var(--scalify-gradient-pink) 75%,
+    var(--scalify-gradient-coral) 100%
+  );
+}
